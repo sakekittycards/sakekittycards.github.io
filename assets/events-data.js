@@ -77,4 +77,8 @@ window.SK_EVENTS = [
   { start: '2026-12-26',                     name: 'Delray Card Show',           loc: 'Delray Beach, FL' },
   { start: '2026-12-27',                     name: 'PokeKon Fest — Fort Myers',  loc: 'DoubleTree by Hilton Fort Myers at Bell Tower Shops · 13051 Bell Tower Drive, Fort Myers, FL 33907', hours: '10am–5pm · Free parking · Kids under 11 free' },
   { start: '2027-01-09', end: '2027-01-10', name: 'The Hobby Card Show',        loc: 'Broward County Convention Center · 1950 Eisenhower Blvd, Fort Lauderdale, FL 33316' },
+  { start: '2027-01-17',                     name: 'Coral Springs Card Show',    loc: 'Reign Volleyball · 1501 Green Road, Deerfield Beach, FL 33064', hours: '10am–4pm' },
+  { start: '2027-02-07',                     name: 'Coral Springs Card Show',    loc: 'Reign Volleyball · 1501 Green Road, Deerfield Beach, FL 33064', hours: '10am–4pm' },
+  { start: '2027-03-14',                     name: 'Coral Springs Card Show',    loc: 'Reign Volleyball · 1501 Green Road, Deerfield Beach, FL 33064', hours: '10am–4pm' },
+  { start: '2027-05-01', end: '2027-05-02', name: 'Coral Springs Card Show',    loc: 'Reign Volleyball · 1501 Green Road, Deerfield Beach, FL 33064', hours: 'Sat & Sun 10am–4pm' },
 ];
